@@ -1,4 +1,4 @@
-## macro_paste Version 1.1.37 (12-21-2026)
+## macro_paste Version 1.1.38 (12-31-2026)
 
 #### New Features
 
